@@ -1,11 +1,11 @@
-name: ci
+name: cd
 
 on:
   push:
     branches: [main]
 
 jobs:
-  tests:
+  deploy:
     name: Deploy
     runs-on: ubuntu-latest
 
